@@ -1,0 +1,17 @@
+name: flutter_migrator
+description: A dry-run CLI tool that analyzes Flutter projects and reports everything needed before upgrading Flutter versions.
+version: 0.1.0
+repository: https://github.com/Harish-Elangovan-10/flutter_migrator
+
+environment:
+  sdk: ">=2.18.0 <4.0.0"
+
+dependencies:
+  args: ^2.4.0
+  yaml: ^3.1.2
+
+dev_dependencies:
+  test: ^1.24.0
+
+executables:
+  flutter_migrator: bin/flutter_migrator.dart
